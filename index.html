@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>to DO</title>
+    <link rel="stylesheet" href="./sctyle.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="container">
+          <img class="todo" src="./imgs/Logo.svg" alt="" />
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section>
+        <div class="container">
+          <form class="forms" action="">
+            <input
+              class="input"
+              type="text"
+              placeholder="Adicione uma nova tarefa"
+            />
+            <div class="criarBtn">
+              <button>Criar</button>
+              <img class="plus" src="./imgs/Vector.svg" alt="" />
+            </div>
+          </form>
+          <ol>
+            <div class="cards">
+              <div class="row">
+                <li>
+                  Integer urna interdum massa libero auctor neque turpis turpis
+                  semper. Duis vel sed fames integer.
+                </li>
+
+                <button class="btn" onclick="">
+                  <img class="trash" src="./imgs/trash.svg" alt="" />
+                </button>
+              </div>
+            </div>
+          </ol>
+          <div class="madal">
+            <h3>New Note</h3>
+            <input class="inputModal" type="text" placeholder="Input your note..." required />
+            <div>
+              <button class="cancel">Cancel</button>
+              <button type="submit" class="apply">Apply</button>
+            </div>
+          </div>
+          <button class="madalbtn"><i class="fa-solid fa-plus"></i></button>
+        </div>
+      </section>
+    </main>
+  </body>
+  <script src="script.js"></script>
+</html>

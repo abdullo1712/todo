@@ -1,0 +1,209 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.container {
+  max-width: 1200px;
+  margin: auto;
+  position: relative;
+}
+
+body {
+  background: #1f1f1f;
+  font-family: "Inter", sans-serif;
+  /* overflow: hidden; */
+}
+nav {
+  background: #0d0d0d;
+  padding: 80px;
+}
+.todo {
+  display: flex;
+  margin: auto;
+  transition: all 0.3s ease;
+}
+.todo:hover {
+  transform: scale(1.1);
+  cursor: pointer;
+}
+form {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 80px;
+  margin-top: -25px;
+}
+form input {
+  width: 638px;
+  height: 54px;
+  padding: 16px;
+  background: #262626;
+  border: 1px solid #0d0d0d;
+  border-radius: 8px;
+  color: #808080;
+  font-weight: 400;
+  font-size: 16px;
+  outline: none;
+}
+.criarBtn {
+  display: flex;
+  gap: 5px;
+  position: relative;
+}
+.criarBtn button {
+  color: #f2f2f2;
+  font-weight: 700;
+  font-size: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #1e6f9f;
+  cursor: pointer;
+  padding: 16px 28px;
+  padding-left: 5px;
+  width: 90px;
+}
+.criarBtn .plus {
+  width: 17px;
+  position: absolute;
+  right: 11px;
+  top: 18px;
+  cursor: pointer;
+}
+
+.row {
+  display: flex;
+  margin: auto;
+  justify-content: space-between;
+  width: 736px;
+  height: 72px;
+  align-items: center;
+  border-radius: 8px;
+  border: 1px solid #333333;
+  background: #262626;
+  margin-bottom: 20px;
+  padding: 0px 50px;
+}
+
+.row ol li {
+  list-style-position: inside;
+  font-weight: 400;
+  font-size: 14px;
+  color: #f2f2f2;
+  margin: 0px 30px;
+}
+.cards {
+  height: 300px;
+  width: 750px;
+  margin: 0 auto;
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+.trash {
+  width: 30px;
+  cursor: pointer;
+}
+.trash:hover {
+  transform: scale(1.05);
+}
+
+.btn {
+  background-color: #262626;
+  border: none;
+}
+
+.madal {
+  width: 420px;
+  background: #262626;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+
+  position: fixed;
+  top: 40%;
+  left: 37%;
+  transform: translate(-50%, -50%);
+
+  color: #f2f2f2;
+  font-family: "Inter", sans-serif;
+  transform: scale(0);
+}
+.madal.active {
+  transform: scale(1);
+}
+
+/* Sarlavha */
+.madal h3 {
+  margin-bottom: 16px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+
+
+/* Input */
+.madal input {
+  width: 100%;
+  height: 48px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #333;
+  background: #1f1f1f;
+  color: #f2f2f2;
+  outline: none;
+  margin-bottom: 20px;
+}
+
+.madal input::placeholder {
+  color: #808080;
+}
+
+.madal input:focus {
+  border-color: #4ea8de;
+}
+
+/* Buttonlar */
+.madal div {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.madal button {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Cancel */
+.madal button:first-child {
+  background: #1e6f9f;
+
+  color: #f2f2f2;
+}
+
+/* Apply */
+.madal button:last-child {
+  background: #1e6f9f;
+  color: #fff;
+}
+
+.madal button:hover {
+  opacity: 0.9;
+}
+
+.madalbtn {
+  background: #1e6f9f;
+
+  width: 50px;
+  height: 50px;
+  font-size: 20px;
+  color: #ffffff;
+  border-radius: 50%;
+  position: absolute;
+  right: 200px;
+  border: none;
+}
